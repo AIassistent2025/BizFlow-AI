@@ -1,0 +1,81 @@
+BIZFLOW OPERATIONS GUIDELINES
+Version 2.1 — Effective January 2026
+=======================================
+
+1. INVENTORY MANAGEMENT POLICY
+
+1.1 Reorder Policy
+All inventory items must maintain stock levels above the defined reorder point at all times.
+When stock falls to or below the reorder point, an automatic purchase order must be generated
+within 24 hours. Safety stock should be calculated as 1.5x the average weekly consumption rate.
+
+1.2 Supplier Diversification
+No single supplier should account for more than 30% of total SKUs in any product category.
+Critical components (lead time > 14 days) must have at least two approved suppliers.
+Annual supplier performance reviews are mandatory.
+
+1.3 Warehouse Distribution
+Inventory should be distributed across warehouses to minimize single-point-of-failure risk.
+No single warehouse should hold more than 50% of total inventory value.
+Cross-docking procedures must be established for high-turnover items.
+
+2. DELIVERY SLA REQUIREMENTS
+
+2.1 Delivery SLA
+All carriers must maintain a minimum 85% on-time delivery rate measured on a rolling 90-day basis.
+Carriers falling below 80% on-time rate must be placed on performance improvement plans.
+Carriers below 70% on-time rate for two consecutive quarters must be replaced.
+
+2.2 Maximum Delivery Windows
+- Domestic shipments: maximum 5 business days
+- European shipments: maximum 7 business days
+- Asia-Pacific shipments: maximum 21 calendar days
+- Emergency orders: maximum 3 business days (any origin)
+
+2.3 Delivery Cost Benchmarks
+Target cost per kilogram shipped:
+- Domestic ground: $0.30-0.60/kg
+- International air: $3.00-8.00/kg
+- International sea: $0.80-1.50/kg
+Overall blended rate target: $1.20/kg or below.
+
+3. CARRIER REQUIREMENTS
+
+3.1 Carrier Qualification
+All carriers must provide real-time tracking capabilities, proof of insurance (minimum $1M coverage),
+and comply with ISO 28000 (Supply Chain Security Management) or equivalent certification.
+
+3.2 Carrier Performance Metrics
+Monthly carrier scorecards must include:
+- On-time delivery percentage
+- Damage/loss rate (target: below 0.5%)
+- Average transit time vs. committed transit time
+- Cost per kilogram trend
+- Responsiveness (average response time to inquiries < 4 hours)
+
+3.3 Preferred Carrier Program
+Carriers maintaining 95%+ on-time rate and below-benchmark pricing qualify for
+preferred status with guaranteed volume commitments and priority booking.
+
+4. REPORTING AND COMPLIANCE
+
+4.1 Operations Audit Frequency
+Full operations audits must be conducted monthly. Quick health checks (Production Health Score)
+should be generated weekly. Any score below 60 triggers an immediate corrective action plan.
+
+4.2 Production Health Score
+The Production Health Score is calculated as:
+- Inventory Health (40%): Percentage of items above reorder point
+- Logistics Health (40%): On-time delivery rate
+- Cost Efficiency (20%): Blended cost per kg vs. $1.20 benchmark
+
+Ratings:
+- 90-100: Excellent
+- 75-89: Good
+- 60-74: Fair — improvement plan required within 14 days
+- 40-59: Poor — escalation to VP Operations
+- Below 40: Critical — emergency operations review within 48 hours
+
+4.3 Document Retention
+All shipping documents, invoices, and audit reports must be retained for minimum 7 years.
+Digital copies must be stored in the company document management system with proper indexing.

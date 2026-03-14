@@ -1,0 +1,21 @@
+sku,product_name,category,quantity,reorder_point,unit_cost,supplier,warehouse
+SKU-001,Servo Motor X200,Components,45,50,128.50,Siemens AG,Warehouse-A
+SKU-002,Aluminum Sheet 2mm,Raw Materials,1200,300,4.20,Alcoa Corp,Warehouse-B
+SKU-003,PCB Board v3.1,Electronics,8,25,34.90,Foxconn,Warehouse-A
+SKU-004,Hydraulic Pump HP-50,Components,120,40,245.00,Bosch Rexroth,Warehouse-C
+SKU-005,Cardboard Box 40x30,Packaging,3500,1000,0.85,PackCo Ltd,Warehouse-B
+SKU-006,Copper Wire 1.5mm,Raw Materials,90,100,12.30,Aurubis AG,Warehouse-A
+SKU-007,LCD Display 7-inch,Electronics,5,20,67.80,LG Electronics,Warehouse-A
+SKU-008,Steel Rod 10mm,Raw Materials,800,200,8.50,ArcelorMittal,Warehouse-C
+SKU-009,Rubber Gasket Set,Components,300,150,3.20,Freudenberg,Warehouse-B
+SKU-010,Power Supply 24V,Electronics,60,30,42.00,Mean Well,Warehouse-A
+SKU-011,Bearing 6205-2RS,Components,15,40,7.90,SKF Group,Warehouse-C
+SKU-012,Plastic Pellets ABS,Raw Materials,2000,500,2.10,BASF SE,Warehouse-B
+SKU-013,Thermal Paste TG-7,Components,200,50,5.60,Thermal Grizzly,Warehouse-A
+SKU-014,Bubble Wrap Roll,Packaging,150,100,12.00,PackCo Ltd,Warehouse-B
+SKU-015,Relay Module 8CH,Electronics,22,30,18.50,Omron Corp,Warehouse-A
+SKU-016,Stainless Bolt M8,Raw Materials,5000,2000,0.35,Wurth Group,Warehouse-C
+SKU-017,Conveyor Belt 5m,Components,3,5,890.00,Continental AG,Warehouse-C
+SKU-018,Solder Wire 0.8mm,Raw Materials,40,60,22.40,Kester,Warehouse-A
+SKU-019,Safety Label Roll,Packaging,800,200,6.50,Avery Dennison,Warehouse-B
+SKU-020,Microcontroller STM32,Electronics,12,35,11.20,STMicroelectronics,Warehouse-A

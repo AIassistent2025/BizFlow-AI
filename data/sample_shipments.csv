@@ -1,0 +1,26 @@
+shipment_id,origin,destination,carrier,ship_date,expected_delivery,actual_delivery,status,weight_kg,cost_usd
+SH-1001,Shanghai,Warehouse-A,Maersk,2026-02-01,2026-02-18,2026-02-17,Delivered,2400,3200.00
+SH-1002,Munich,Warehouse-C,DHL Express,2026-02-03,2026-02-07,2026-02-07,Delivered,85,420.00
+SH-1003,Shenzhen,Warehouse-A,FedEx,2026-02-05,2026-02-12,2026-02-16,Delivered,320,1850.00
+SH-1004,Hamburg,Warehouse-B,Maersk,2026-02-06,2026-02-22,2026-02-21,Delivered,1800,2600.00
+SH-1005,Detroit,Warehouse-C,UPS,2026-02-08,2026-02-11,2026-02-14,Delivered,150,380.00
+SH-1006,Osaka,Warehouse-A,DHL Express,2026-02-10,2026-02-15,2026-02-15,Delivered,45,650.00
+SH-1007,Stuttgart,Warehouse-C,DHL Express,2026-02-12,2026-02-16,2026-02-16,Delivered,210,520.00
+SH-1008,Taipei,Warehouse-A,FedEx,2026-02-14,2026-02-21,2026-02-25,Delivered,180,1420.00
+SH-1009,Chicago,Warehouse-B,UPS,2026-02-15,2026-02-18,2026-02-18,Delivered,95,290.00
+SH-1010,Seoul,Warehouse-A,Maersk,2026-02-16,2026-03-02,2026-03-01,Delivered,3100,4100.00
+SH-1011,Milan,Warehouse-B,DHL Express,2026-02-18,2026-02-22,2026-02-24,Delivered,120,480.00
+SH-1012,Shenzhen,Warehouse-A,FedEx,2026-02-20,2026-02-27,2026-03-03,Delivered,250,1650.00
+SH-1013,Munich,Warehouse-C,DHL Express,2026-02-22,2026-02-26,2026-02-26,Delivered,75,410.00
+SH-1014,Shanghai,Warehouse-B,Maersk,2026-02-24,2026-03-10,2026-03-09,Delivered,2800,3800.00
+SH-1015,Detroit,Warehouse-C,UPS,2026-02-26,2026-03-01,2026-03-04,Delivered,200,450.00
+SH-1016,Osaka,Warehouse-A,FedEx,2026-02-28,2026-03-07,2026-03-07,Delivered,60,780.00
+SH-1017,Hamburg,Warehouse-B,Maersk,2026-03-01,2026-03-15,,In Transit,1500,2400.00
+SH-1018,Taipei,Warehouse-A,DHL Express,2026-03-03,2026-03-08,,In Transit,90,580.00
+SH-1019,Stuttgart,Warehouse-C,DHL Express,2026-03-05,2026-03-09,,In Transit,160,490.00
+SH-1020,Seoul,Warehouse-A,FedEx,2026-03-07,2026-03-14,,In Transit,140,1100.00
+SH-1021,Chicago,Warehouse-B,UPS,2026-03-08,2026-03-11,2026-03-11,Delivered,80,260.00
+SH-1022,Shenzhen,Warehouse-A,Maersk,2026-03-09,2026-03-25,,In Transit,3500,4500.00
+SH-1023,Munich,Warehouse-C,UPS,2026-03-10,2026-03-14,,In Transit,110,370.00
+SH-1024,Milan,Warehouse-B,DHL Express,2026-03-11,2026-03-15,,In Transit,65,430.00
+SH-1025,Detroit,Warehouse-C,FedEx,2026-03-12,2026-03-15,,In Transit,190,890.00
