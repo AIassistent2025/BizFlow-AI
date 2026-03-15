@@ -19,38 +19,6 @@ Upload your **inventory CSV** and **shipments CSV** — three AI agents work seq
 ## Architecture
 
 ```mermaid
-graph TD
-    A[CSV] --> T1
-    B[CSV] --> T2
-    C[TXT] --> T3
-
-    subgraph Agents
-        T1[Inventory<br/>Strategist]
-        T2[Logistics<br/>Coordinator]
-        T3[Operations<br/>Auditor]
-    end
-
-    T1 -->|audit| T2
-    T2 -->|risks| T3
-    T3 --> R[Report]
-
-    R --> D[Streamlit]
-    R --> E[CLI]
-
-    style A fill:#42a5f5,color:#000
-    style B fill:#42a5f5,color:#000
-    style C fill:#66bb6a,color:#000
-    style T1 fill:#ff9800,color:#000
-    style T2 fill:#ff9800,color:#000
-    style T3 fill:#ff9800,color:#000
-    style R fill:#ab47bc,color:#fff
-    style D fill:#78909c,color:#fff
-    style E fill:#78909c,color:#fff
-```
-
-## Agent Flow
-
-```mermaid
 sequenceDiagram
     participant U as User
     participant IS as Inventory Strategist
