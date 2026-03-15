@@ -20,22 +20,32 @@ Upload your **inventory CSV** and **shipments CSV** — three AI agents work seq
 
 ```mermaid
 graph TD
-    A[Inventory CSV] --> T1[Inventory Strategist Agent]
-    B[Shipments CSV] --> T2[Logistics Coordinator Agent]
-    C[Business Guidelines] --> T3[Operations Auditor Agent]
+    A[Inventory CSV] --> T1[Inventory\nStrategist]
+    B[Shipments CSV] --> T2[Logistics\nCoordinator]
+    C[Guidelines] --> T3[Operations\nAuditor]
 
     T1 -->|Supply Audit| T2
     T2 -->|Risk Report| T3
-    T3 --> R[Operations Optimization Report]
+    T3 --> R[Optimization\nReport]
 
-    subgraph CrewAI Sequential Process
+    subgraph CrewAI
         T1
         T2
         T3
     end
 
-    R --> D[Streamlit Dashboard]
-    R --> E[CLI Output]
+    R --> D[Streamlit]
+    R --> E[CLI]
+
+    style A fill:#42a5f5,color:#000
+    style B fill:#42a5f5,color:#000
+    style C fill:#66bb6a,color:#000
+    style T1 fill:#ff9800,color:#000
+    style T2 fill:#ff9800,color:#000
+    style T3 fill:#ff9800,color:#000
+    style R fill:#ab47bc,color:#fff
+    style D fill:#78909c,color:#fff
+    style E fill:#78909c,color:#fff
 ```
 
 ## Agent Flow
